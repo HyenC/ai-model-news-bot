@@ -1,0 +1,41 @@
+[
+ {
+  "kind": "new",
+  "model_key": "seed-audio-1.5",
+  "model_name": "Seed Audio 1.5",
+  "maker": "ByteDance",
+  "modality": "오디오",
+  "one_liner": "ByteDance의 음성·음악·효과음 생성 오디오 모델 새 버전",
+  "features": [
+   "텍스트 지시로 보컬·효과음·배경음 분리",
+   "트랙별 오디오·유형·내용 설명 반환"
+  ],
+  "vs_previous": "",
+  "upcoming": false,
+  "other_availability": "",
+  "event": "fal.ai에 새로 등록",
+  "date": "발표일: 2026-11-30(월) · fal.ai 등록일 기준",
+  "platforms": {
+   "replicate": "",
+   "runware": "",
+   "byteplus": "",
+   "google": "",
+   "fal": "https://fal.ai/models/bytedance/seed-audio-1.5/stem-separation"
+  },
+  "sources": [
+   {
+    "url": "https://fal.ai/models/bytedance/seed-audio-1.5/stem-separation",
+    "title": "Seed Audio 1.5"
+   },
+   {
+    "url": "https://fal.ai/models/bytedance/seed-audio-1.5/video-translation",
+    "title": "Seed Audio 1.5"
+   },
+   {
+    "url": "https://fal.ai/models/bytedance/seed-audio-1.5/text-to-audio",
+    "title": "Seed Audio 1.5"
+   }
+  ],
+  "at": "2026-11-30T12:10:50.399107+00:00"
+ }
+]
