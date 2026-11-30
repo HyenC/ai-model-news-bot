@@ -77,6 +77,7 @@
    "bria/replace-background",
    "bria/rmbg-3",
    "bria/upscale/creative",
+   "bria/upscale/image/exact",
    "bria/video/background-removal",
    "bria/video/background-removal/green-screen-despill",
    "bria/video/background-removal/realtime",
@@ -1343,6 +1344,7 @@
    "internlm/Sage-Interaction",
    "kandinskylab/Kandinsky-6.0-VSR-2.0-distilled2steps-Diffusers",
    "kandinskylab/Kandinsky-ImageSR-2.0",
+   "kandinskylab/Kandinsky-ImageSR-2.0-GGUF",
    "kyutai/AURA-1.3B",
    "kyutai/AURA-1.3B-Teacher-TalkVerse",
    "kyutai/AURA-5B",
@@ -1516,6 +1518,7 @@
    "https://huggingface.co/blog/LiquidAI/lfm3",
    "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
    "https://huggingface.co/blog/agentic-evals",
+   "https://huggingface.co/blog/allenai/olmicro",
    "https://huggingface.co/blog/allenai/robotrack",
    "https://huggingface.co/blog/allenai/toyblocks",
    "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
@@ -2905,6 +2908,7 @@
    "https://suno.com/blog/suno-students",
    "https://suno.com/blog/suno-studio",
    "https://suno.com/blog/suno-updates-tos",
+   "https://suno.com/blog/tiktok-music-library",
    "https://suno.com/blog/tips-for-complete-profile",
    "https://suno.com/blog/tips-for-publishing",
    "https://suno.com/blog/v-day",
@@ -3826,6 +3830,16 @@
    "model_key": "seed-audio-1.5",
    "source": "fal",
    "at": "2026-11-30T12:10:49.955760+00:00"
+  },
+  {
+   "model_key": "bria-upscale-exact",
+   "source": "fal",
+   "at": "2026-11-30T17:11:01.106012+00:00"
+  },
+  {
+   "model_key": "kandinsky-imagesr-2.0-gguf",
+   "source": "hf",
+   "at": "2026-11-30T17:11:01.106012+00:00"
   }
  ],
  "seeded_labels": [
