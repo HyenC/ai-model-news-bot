@@ -101,5 +101,14 @@
    }
   ],
   "at": "2026-11-30T17:11:01.908176+00:00"
+ },
+ {
+  "kind": "followup",
+  "model_key": "kling-image-4.0",
+  "model_name": "Kling Image 4.0",
+  "platforms": {
+   "replicate": "https://replicate.com/kwaivgi/kling-v4-image"
+  },
+  "at": "2026-12-01T01:10:29.280261+00:00"
  }
 ]
