@@ -55,6 +55,9 @@ RSS_FEEDS = {
     "ElevenLabs": "https://elevenlabs.io/blog/rss.xml",
     "Google AI 블로그": "https://blog.google/technology/ai/rss/",
     "Qwen 블로그": "https://qwenlm.github.io/blog/index.xml",
+    # Higgsfield 는 새 모델을 독점·선공개로 붙이는 일이 많아(예: MAGI-2) 변경 기록을 본다.
+    # 이미 알린 모델은 model_key 중복 규칙으로 걸러져 새 모델만 간다.
+    "Higgsfield 변경 기록": "https://higgsfield.ai/creator-hub/changelog/rss.xml",
 }
 
 # RSS 가 없는 모델 회사는 뉴스·블로그 페이지에 새 글 링크가 생기는지 본다.
