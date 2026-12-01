@@ -452,6 +452,45 @@ def fetch_blogs() -> list[tuple[str, str, dict]]:
     return out
 
 
+# 텐센트 WAND 는 소식·변경 기록 페이지가 없어, 제품 소개 페이지에 새 모델 이름(WAND-○○)이 생기는지 본다.
+# 새 모델 종류만 잡히고, 버전 업(1.0 → 1.5)은 페이지에 버전이 안 나와서 못 잡는다.
+TENCENT_WAND_PAGES = [
+    "https://cloud.tencent.com/product/wand",
+    "https://wand.tencentcloud.com/",
+    "https://wand.tencentcloud.com/lab",
+]
+_WAND_NAME = re.compile(r"\bWAND-[A-Z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)*")
+
+
+def fetch_tencent_wand() -> list[tuple[str, str, dict]]:
+    found: dict[str, dict] = {}
+    ok = 0
+    for page in TENCENT_WAND_PAGES:
+        try:
+            r = requests.get(page, headers={"User-Agent": "Mozilla/5.0 (Macintosh)"}, timeout=30)
+            r.raise_for_status()
+        except requests.RequestException as e:
+            print(f"[경고] 텐센트 WAND 페이지 실패: {page} ({type(e).__name__})")
+            continue
+        ok += 1
+        text = re.sub(r"<[^>]+>", " ", html_lib.unescape(r.text))
+        text = re.sub(r"\s+", " ", text)
+        for m in _WAND_NAME.finditer(text):
+            name = m.group(0)
+            ctx = text[max(0, m.start() - 60): m.end() + 300].strip()
+            prev = found.get(name)
+            if prev is None or len(ctx) > len(prev["description"]):
+                found[name] = {
+                    "source_label": "텐센트 WAND 제품 페이지",
+                    "title": f"{name} (텐센트 WAND 제품 페이지에 새로 보인 모델 이름)",
+                    "description": ctx[:600],
+                    "url": page,
+                }
+    if ok == 0:
+        raise RuntimeError("텐센트 WAND 페이지를 하나도 읽지 못함")
+    return [("tencent_wand", k, v) for k, v in found.items()]
+
+
 def fetch_fal_retiring() -> list[tuple[str, str, dict]]:
     """fal.ai 목록에서 종료 예정일(retires_at)이 잡힌 모델. fetch_fal 이 먼저 성공해야 한다."""
     if _FAL_RETIRING is None:
@@ -547,7 +586,7 @@ NEEDS_DESCRIPTION = {"replicate", "runware", "blog"}
 
 SOURCES = {
     "fal": fetch_fal, "replicate": fetch_replicate, "runware": fetch_runware, "byteplus": fetch_byteplus, "google": fetch_google,
-    "hf": fetch_hf, "rss": fetch_rss, "blog": fetch_blogs,
+    "hf": fetch_hf, "rss": fetch_rss, "blog": fetch_blogs, "tencent_wand": fetch_tencent_wand,
     "fal_retire": fetch_fal_retiring, "deprecation": fetch_deprecations,
 }
 # 제공 종료 공지 소스. 새 모델 후보와 따로 판단한다(out/retirements.json).

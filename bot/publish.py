@@ -84,6 +84,7 @@ EVENT_LABEL = {
     "byteplus": "BytePlus에 새로 등록",
     "google": "Google(Gemini API·Vertex AI)에 새로 등록",
     "hf": "Hugging Face에 공개",
+    "tencent_wand": "텐센트 WAND 제품 페이지에 새로 등장",
 }
 
 
