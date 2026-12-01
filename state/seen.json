@@ -3642,6 +3642,16 @@
    "vertex/lyria/lyria-002",
    "vertex/lyria/lyria-3",
    "vertex/veo/3-1-generate"
+  ],
+  "tencent_wand": [
+   "WAND-Codec",
+   "WAND-Enhance",
+   "WAND-EraseVibe",
+   "WAND-Vega",
+   "WAND-Vega-Audio",
+   "WAND-Vega-Image",
+   "WAND-Vega-VL",
+   "WAND-Vega-Video"
   ]
  },
  "posted": [
@@ -3890,6 +3900,7 @@
   "fal.ai",
   "fal.ai 블로그",
   "fal.ai 종료 예정",
-  "xAI 모델 문서"
+  "xAI 모델 문서",
+  "텐센트 WAND 제품 페이지"
  ]
 }
