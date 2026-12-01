@@ -86,7 +86,7 @@ DEPRECATION_PAGES = {
     "ElevenLabs 변경 기록": ("https://elevenlabs.io/docs/changelog", "keyword"),
     "MiniMax 모델 공지": ("https://platform.minimax.io/docs/release-notes/models", "keyword"),
     "Luma 변경 기록": ("https://docs.lumalabs.ai/changelog", "keyword"),
-    "xAI 모델 문서": ("https://docs.x.ai/developers/models", "keyword"),
+    "xAI 모델 문서": ("https://docs.grok.com/developers/models", "keyword"),
     "Replicate 변경 기록": ("https://replicate.com/changelog", "keyword"),
 }
 DEPRECATION_WORDS = re.compile(
