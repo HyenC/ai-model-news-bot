@@ -1285,6 +1285,7 @@
    "xai/tts/v1"
   ],
   "hf": [
+   "0ppxnhximxr/SnapRef-Moss-PRE1",
    "0ppxnhximxr/snapref-v2a",
    "0ppxnhximxr/snapref-v2s",
    "Abiray/MiniMax-H3-Image-GGUF",
