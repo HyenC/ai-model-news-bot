@@ -1255,6 +1255,7 @@
    "veed/fabric-1.0/text",
    "veed/lipsync",
    "veed/lipsync/v2",
+   "veed/reframe",
    "veed/subtitles",
    "veed/video-background-removal",
    "veed/video-background-removal/fast",
@@ -3072,6 +3073,7 @@
    "https://www.recraft.ai/blog/image-upscaler-vs-image-enhancer",
    "https://www.recraft.ai/blog/imagineart-2-0-vs-recraft-v4-1",
    "https://www.recraft.ai/blog/inpainting-with-ai-how-to-edit-images-with-precision-using-recraft",
+   "https://www.recraft.ai/blog/instagram-post-size",
    "https://www.recraft.ai/blog/introducing--external-models-in-recraft",
    "https://www.recraft.ai/blog/introducing-chat-mode-create-through-conversation",
    "https://www.recraft.ai/blog/introducing-prompt-based-editing-the-ingenious-shortcut-for-your-ai-images",
@@ -3915,6 +3917,11 @@
    "model_key": "seed-audio-1.5",
    "source": "byteplus",
    "at": "2026-12-02T07:10:35.824861+00:00"
+  },
+  {
+   "model_key": "veed-reframe",
+   "source": "fal",
+   "at": "2026-12-02T14:10:23.780439+00:00"
   }
  ],
  "seeded_labels": [

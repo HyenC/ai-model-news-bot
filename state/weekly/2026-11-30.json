@@ -119,5 +119,37 @@
    "byteplus": "https://docs.byteplus.com/en/docs/ModelArk/model-list"
   },
   "at": "2026-12-02T07:10:36.183077+00:00"
+ },
+ {
+  "kind": "new",
+  "model_key": "veed-reframe",
+  "model_name": "Veed Reframe",
+  "maker": "VEED",
+  "modality": "영상",
+  "one_liner": "가로 영상을 세로 9:16 영상으로 바꿔 주는 영상 편집 모델",
+  "features": [
+   "가로 영상→세로 9:16 변환",
+   "샷마다 동작을 따라가는 구도",
+   "자막 추가 옵션"
+  ],
+  "vs_previous": "",
+  "upcoming": false,
+  "other_availability": "",
+  "event": "fal.ai에 새로 등록",
+  "date": "발표일: 2026-12-02(수) · fal.ai 등록일 기준",
+  "platforms": {
+   "replicate": "",
+   "runware": "",
+   "byteplus": "",
+   "google": "",
+   "fal": "https://fal.ai/models/veed/reframe"
+  },
+  "sources": [
+   {
+    "url": "https://fal.ai/models/veed/reframe",
+    "title": "Veed Reframe"
+   }
+  ],
+  "at": "2026-12-02T14:10:24.179085+00:00"
  }
 ]
