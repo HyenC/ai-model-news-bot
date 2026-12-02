@@ -110,5 +110,14 @@
    "replicate": "https://replicate.com/kwaivgi/kling-v4-image"
   },
   "at": "2026-12-01T01:10:29.280261+00:00"
+ },
+ {
+  "kind": "followup",
+  "model_key": "seed-audio-1.5",
+  "model_name": "Seed Audio 1.5",
+  "platforms": {
+   "byteplus": "https://docs.byteplus.com/en/docs/ModelArk/model-list"
+  },
+  "at": "2026-12-02T07:10:36.183077+00:00"
  }
 ]

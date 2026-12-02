@@ -3571,6 +3571,7 @@
    "deepseek-v4-pro-260425",
    "deepseek-v4-pro-ga-260813",
    "dola-seed-2-1-turbo-260628",
+   "dola-seed-audio-1-5-261128",
    "dola-seedream-5-0-flash-260915",
    "dola-seedream-5-0-pro-260628",
    "dola-seedream-5-5-261028",
@@ -3905,6 +3906,11 @@
    "model_key": "kling-image-4.0",
    "source": "replicate",
    "at": "2026-12-01T01:10:28.915810+00:00"
+  },
+  {
+   "model_key": "seed-audio-1.5",
+   "source": "byteplus",
+   "at": "2026-12-02T07:10:35.824861+00:00"
   }
  ],
  "seeded_labels": [
