@@ -151,5 +151,37 @@
    }
   ],
   "at": "2026-12-02T14:10:24.179085+00:00"
+ },
+ {
+  "kind": "new",
+  "model_key": "ltx-2.5",
+  "model_name": "LTX 2.5 Compositing",
+  "maker": "Lightricks",
+  "modality": "영상",
+  "one_liner": "거친 합성 영상을 자연스러운 한 장면으로 다듬는 모델",
+  "features": [
+   "영상→영상 합성 보정",
+   "원본 타이밍 유지",
+   "원본 오디오 유지"
+  ],
+  "vs_previous": "",
+  "upcoming": false,
+  "other_availability": "",
+  "event": "fal.ai에 새로 등록",
+  "date": "발표일: 2026-12-01(화) · fal.ai 등록일 기준",
+  "platforms": {
+   "replicate": "",
+   "runware": "",
+   "byteplus": "",
+   "google": "",
+   "fal": "https://fal.ai/models/lightricks/ltx-2.5/compositing"
+  },
+  "sources": [
+   {
+    "url": "https://fal.ai/models/lightricks/ltx-2.5/compositing",
+    "title": "LTX 2.5 Compositing"
+   }
+  ],
+  "at": "2026-12-02T19:10:08.550257+00:00"
  }
 ]

@@ -1104,6 +1104,7 @@
    "krea/v3/text-to-image",
    "krea/v3/text-to-image/lora",
    "lightricks/ltx-2.5/alpha-gen",
+   "lightricks/ltx-2.5/compositing",
    "lightricks/ltx-2.5/hdr",
    "lightricks/ltx-2.5/image-to-video/fast",
    "lightricks/ltx-2.5/image-to-video/pro",
@@ -3930,6 +3931,11 @@
    "model_key": "veed-reframe",
    "source": "fal",
    "at": "2026-12-02T14:10:23.780439+00:00"
+  },
+  {
+   "model_key": "ltx-2.5",
+   "source": "fal",
+   "at": "2026-12-02T19:10:08.230427+00:00"
   }
  ],
  "seeded_labels": [
