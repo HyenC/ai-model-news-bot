@@ -23,6 +23,8 @@
    "blackforestlabs/flux-3-max/keyframes-to-video",
    "blackforestlabs/flux-3-max/text-to-video",
    "blackforestlabs/flux-3.1/edit-image",
+   "blackforestlabs/flux-3.1/fast/edit-image",
+   "blackforestlabs/flux-3.1/fast/text-to-image",
    "blackforestlabs/flux-3.1/text-to-image",
    "blackforestlabs/flux-3/draft-enhance",
    "blackforestlabs/flux-3/edit-image",
@@ -1343,6 +1345,7 @@
    "data-archetype/dflow_2b",
    "data-archetype/moss_image_base_dmd2",
    "empero-ai/PiVo-1.4M",
+   "google/medgemma-2-E4B-it",
    "inclusionAI/Duo-1.0-causal-base",
    "inclusionAI/Duo-1.0-distill",
    "inclusionAI/Duo-1.0-distill-quant",
@@ -1643,6 +1646,7 @@
    "https://openai.com/business/customer-stories/leave-a-nest",
    "https://openai.com/business/customer-stories/momentic",
    "https://openai.com/business/customer-stories/netomi-2026",
+   "https://openai.com/business/customer-stories/pillsbury",
    "https://openai.com/business/customer-stories/revolut",
    "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
    "https://openai.com/business/customer-stories/shield",
@@ -3967,6 +3971,11 @@
    "model_key": "flux-3.1",
    "source": "blog",
    "at": "2026-12-03T18:10:48.073676+00:00"
+  },
+  {
+   "model_key": "flux-3.1-fast",
+   "source": "fal",
+   "at": "2026-12-03T20:10:16.254221+00:00"
   }
  ],
  "seeded_labels": [

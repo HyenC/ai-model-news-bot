@@ -214,5 +214,42 @@
    }
   ],
   "at": "2026-12-03T18:10:48.423478+00:00"
+ },
+ {
+  "kind": "new",
+  "model_key": "flux-3.1-fast",
+  "model_name": "FLUX 3.1 Image Fast",
+  "maker": "Black Forest Labs",
+  "modality": "이미지",
+  "one_liner": "FLUX 3.1 이미지 모델의 공식 고속 모드",
+  "features": [
+   "텍스트→이미지, 이미지 편집",
+   "참조 이미지 최대 10장",
+   "1K·2K·4K 해상도 출력",
+   "텍스트 렌더링 개선"
+  ],
+  "vs_previous": "FLUX 3.1 Image 의 고속 모드로, 대량 작업용으로 더 낮은 가격에 제공됩니다.",
+  "upcoming": false,
+  "other_availability": "",
+  "event": "fal.ai에 새로 등록",
+  "date": "발표일: 2026-12-04(금) · fal.ai 등록일 기준",
+  "platforms": {
+   "replicate": "",
+   "runware": "",
+   "byteplus": "",
+   "google": "",
+   "fal": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-image"
+  },
+  "sources": [
+   {
+    "url": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/edit-image",
+    "title": "Flux 3.1 Image Fast"
+   },
+   {
+    "url": "https://fal.ai/models/blackforestlabs/flux-3.1/fast/text-to-image",
+    "title": "Flux 3.1 Image Fast"
+   }
+  ],
+  "at": "2026-12-03T20:10:16.518668+00:00"
  }
 ]
