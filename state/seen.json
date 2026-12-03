@@ -1362,6 +1362,8 @@
    "mehdi-hf/cilla-mini",
    "mehdi-hf/tiny-ava",
    "n4ze3m/tiny-voca",
+   "nvidia/MiniMax-H3-FP8",
+   "nvidia/MiniMax-H3-NVFP4",
    "oddadmix/tiny-voca-arabic",
    "ostris/ostris_h3_image_vae",
    "owensong/Inflect-Mini-v3",
