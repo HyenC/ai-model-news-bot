@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-04",
  "models": {
   "alibaba/happyhorse-1.0": {
    "price": {
@@ -215,13 +215,13 @@
   "alibaba/wan-3": {
    "price": {
     "target resolution=480p": [
-     "$0.035 per second of output video"
+     "$0.05 per second of output video"
     ],
     "target resolution=720p": [
-     "$0.07 per second of output video"
+     "$0.10 per second of output video"
     ],
     "target resolution=1080p": [
-     "$0.14 per second of output video"
+     "$0.20 per second of output video"
     ]
    },
    "options": {
@@ -7507,8 +7507,8 @@
   "google/gemini-4-carbon": {
    "price": {
     "기본": [
-     "$2 per million input tokens",
-     "$0.01 per thousand output tokens"
+     "$4 per million input tokens",
+     "$0.02 per thousand output tokens"
     ]
    },
    "options": {
@@ -26895,6 +26895,97 @@
     },
     "reference_images": {
      "type": "array"
+    }
+   }
+  },
+  "kwaivgi/kling-v4-image": {
+   "price": {
+    "target resolution=2k": [
+     "$0.063 per output image",
+     "$0.003 per reference image"
+    ],
+    "target resolution=4k": [
+     "$0.094 per output image",
+     "$0.003 per reference image"
+    ],
+    "target resolution=8k": [
+     "$0.157 per output image",
+     "$0.003 per reference image"
+    ]
+   },
+   "options": {
+    "prompt": {
+     "type": "string"
+    },
+    "num_images": {
+     "type": "integer",
+     "default": 1,
+     "minimum": 1,
+     "maximum": 9
+    },
+    "resolution": {
+     "type": "string",
+     "enum": [
+      "2k",
+      "4k",
+      "8k"
+     ],
+     "default": "2k"
+    },
+    "result_type": {
+     "type": "string",
+     "enum": [
+      "single",
+      "series"
+     ],
+     "default": "single"
+    },
+    "aspect_ratio": {
+     "type": "string",
+     "enum": [
+      "auto",
+      "1:1",
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "3:2",
+      "2:3",
+      "21:9"
+     ],
+     "default": "auto"
+    },
+    "series_amount": {
+     "type": "integer",
+     "default": 4,
+     "minimum": 0,
+     "maximum": 10
+    },
+    "reference_images": {
+     "type": "array",
+     "default": []
+    }
+   }
+  },
+  "prunaai/p-video-2-pro-lipsync": {
+   "price": {
+    "기본": [
+     "$0.025 per second of output video"
+    ]
+   },
+   "options": {
+    "seed": {
+     "type": "integer"
+    },
+    "audio": {
+     "type": "string"
+    },
+    "video": {
+     "type": "string"
+    },
+    "enable_safety_filter": {
+     "type": "boolean",
+     "default": false
     }
    }
   }
