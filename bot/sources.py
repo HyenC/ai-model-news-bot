@@ -191,10 +191,14 @@ def fetch_runware() -> list[tuple[str, str, dict]]:
             continue
         text = re.search(r'"searchText":"(.*?)"', rec).group(1).split()
         creator = re.search(r'"creatorId":"(.*?)"', rec).group(1)
-        slug_i = next((i for i, t in enumerate(text) if t.startswith(creator + "-")), None)
-        if slug_i is None:
+        if creator == "$undefined":
+            creator = ""
+        # slug 는 AIR ID(예: bfl:flux@3.1-image) 바로 앞 단어. 회사 ID 와 slug 앞부분이 다를 수 있다(black-forest-labs → bfl-...)
+        air_i = next((i for i, t in enumerate(text) if ":" in t and "@" in t), None)
+        if not air_i:
             continue
-        slug, air = text[slug_i], text[slug_i + 1] if slug_i + 1 < len(text) else ""
+        slug_i = air_i - 1
+        slug, air = text[slug_i], text[air_i]
         price = re.search(r'"startingPrice":([0-9.]+|null)', rec).group(1)
         out[slug] = {
             "source_label": "Runware",
