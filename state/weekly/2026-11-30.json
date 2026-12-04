@@ -251,5 +251,69 @@
    }
   ],
   "at": "2026-12-03T20:10:16.518668+00:00"
+ },
+ {
+  "kind": "new",
+  "model_key": "unlimited-svg",
+  "model_name": "Unlimited SVG",
+  "maker": "Baidu",
+  "modality": "이미지",
+  "one_liner": "래스터 이미지를 편집 가능한 SVG로 바꾸는 모델",
+  "features": [
+   "이미지→SVG 벡터 변환",
+   "도형·색상 재구성",
+   "겹친 요소도 벡터로 복원"
+  ],
+  "vs_previous": "",
+  "upcoming": false,
+  "other_availability": "",
+  "event": "fal.ai에 새로 등록",
+  "date": "발표일: 2026-12-03(목) · fal.ai 등록일 기준",
+  "platforms": {
+   "replicate": "",
+   "runware": "",
+   "byteplus": "",
+   "google": "",
+   "fal": "https://fal.ai/models/baidu/unlimited-svg"
+  },
+  "sources": [
+   {
+    "url": "https://fal.ai/models/baidu/unlimited-svg",
+    "title": "Unlimited SVG"
+   }
+  ],
+  "at": "2026-12-04T22:14:04.374333+00:00"
+ },
+ {
+  "kind": "new",
+  "model_key": "kandinsky-videosr-2.0",
+  "model_name": "Kandinsky Video SR 2.0",
+  "maker": "Kandinsky",
+  "modality": "영상",
+  "one_liner": "Kandinsky 6.0 기반 영상 초해상도 업스케일 모델",
+  "features": [
+   "영상→영상 업스케일",
+   "공간 디테일 복원",
+   "Kandinsky 6.0 기반 파이프라인"
+  ],
+  "vs_previous": "",
+  "upcoming": false,
+  "other_availability": "",
+  "event": "fal.ai에 새로 등록",
+  "date": "발표일: 2026-12-03(목) · fal.ai 등록일 기준",
+  "platforms": {
+   "replicate": "",
+   "runware": "",
+   "byteplus": "",
+   "google": "",
+   "fal": "https://fal.ai/models/kandinsky/video-sr/v2"
+  },
+  "sources": [
+   {
+    "url": "https://fal.ai/models/kandinsky/video-sr/v2",
+    "title": "Kandinsky Video SR 2.0"
+   }
+  ],
+  "at": "2026-12-04T22:14:04.934836+00:00"
  }
 ]

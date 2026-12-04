@@ -19,6 +19,7 @@
    "alibaba/wan-3.0/text-to-video",
    "argil/avatars/text-to-video",
    "async/tts-pro/v1.0",
+   "baidu/unlimited-svg",
    "blackforestlabs/flux-3-max/image-to-video",
    "blackforestlabs/flux-3-max/keyframes-to-video",
    "blackforestlabs/flux-3-max/text-to-video",
@@ -1088,6 +1089,8 @@
    "ideogram/v4/tiling/lora",
    "ideogram/vector/image-to-vector",
    "ideogram/vector/text-to-vector",
+   "kandinsky/image-sr/v2",
+   "kandinsky/video-sr/v2",
    "kling/v4/flash/image-to-video",
    "kling/v4/flash/reference-to-video",
    "kling/v4/flash/text-to-video",
@@ -1347,6 +1350,7 @@
    "data-archetype/dflow_2b",
    "data-archetype/moss_image_base_dmd2",
    "empero-ai/PiVo-1.4M",
+   "goldhub/YuE2-RS-FTW-4.6B",
    "google/medgemma-2-E4B-it",
    "inclusionAI/Duo-1.0-causal-base",
    "inclusionAI/Duo-1.0-distill",
@@ -4156,6 +4160,16 @@
    "model_key": "dbe82beb932bae1a",
    "source": "retire",
    "at": "2026-12-04T03:10:34.455603+00:00"
+  },
+  {
+   "model_key": "unlimited-svg",
+   "source": "fal",
+   "at": "2026-12-04T22:14:03.895604+00:00"
+  },
+  {
+   "model_key": "kandinsky-videosr-2.0",
+   "source": "fal",
+   "at": "2026-12-04T22:14:03.895604+00:00"
   }
  ],
  "seeded_labels": [
