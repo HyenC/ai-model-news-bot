@@ -1312,6 +1312,7 @@
    "Ekam/Libra-TTS",
    "FixedSeed/Robin",
    "H3-Tiny/MiniMax-H3-Tiny-ComfyUI",
+   "HikariDawn/CodecOPSD-H3-Ref2VA",
    "KBlueLeaf/MOSS-Image-heal",
    "KittenML/kitten-tts-2-mini",
    "Lakonik/pi-H3",
@@ -2835,7 +2836,10 @@
    "https://lumalabs.ai/news/best-ai-packaging-design-tools-cpg-brands",
    "https://lumalabs.ai/news/best-ai-video-models",
    "https://lumalabs.ai/news/best-ai-video-models-ugc-ads",
+   "https://lumalabs.ai/news/brand-book-examples",
+   "https://lumalabs.ai/news/brand-color-palette",
    "https://lumalabs.ai/news/brand-consistency-with-ai",
+   "https://lumalabs.ai/news/brand-guidelines-template",
    "https://lumalabs.ai/news/brand-kit-character-library",
    "https://lumalabs.ai/news/building-canvas-native-agents",
    "https://lumalabs.ai/news/camera-angle-concepts",
@@ -3702,6 +3706,7 @@
    "Runware 변경 기록#3ce76dc443ec9ac7",
    "Runware 변경 기록#40d37a5feced982b",
    "Runware 변경 기록#42f542cf8c7295ca",
+   "Runware 변경 기록#4478c33fdb905555",
    "Runware 변경 기록#45fe25be152007c7",
    "Runware 변경 기록#48502aedd160cb5b",
    "Runware 변경 기록#49a09663cc030051",
@@ -3715,6 +3720,7 @@
    "Runware 변경 기록#5a7d4b57d0a162e1",
    "Runware 변경 기록#5b209cb26acbafbf",
    "Runware 변경 기록#5fbd054c8b1f9263",
+   "Runware 변경 기록#62af9f2f3f52a962",
    "Runware 변경 기록#65283d384058b22b",
    "Runware 변경 기록#65c5cdc69c765ab4",
    "Runware 변경 기록#65ebbac6ad16fc65",
@@ -3743,6 +3749,7 @@
    "Runware 변경 기록#93947cec11087a22",
    "Runware 변경 기록#93ca025b6ab95974",
    "Runware 변경 기록#94e322092a760b77",
+   "Runware 변경 기록#972c182ef8b1d70e",
    "Runware 변경 기록#97f0d036d453aef0",
    "Runware 변경 기록#9be9f3584e9dc6fe",
    "Runware 변경 기록#9ce69d43f38f04a7",
@@ -4172,6 +4179,16 @@
    "model_key": "kandinsky-videosr-2.0",
    "source": "fal",
    "at": "2026-12-04T22:14:03.895604+00:00"
+  },
+  {
+   "model_key": "add802aa95358f70",
+   "source": "retire",
+   "at": "2026-12-05T17:10:42.416823+00:00"
+  },
+  {
+   "model_key": "6aa129f0e0a095a9",
+   "source": "retire",
+   "at": "2026-12-05T17:10:42.416823+00:00"
   }
  ],
  "seeded_labels": [
