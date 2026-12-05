@@ -315,5 +315,14 @@
    }
   ],
   "at": "2026-12-04T22:14:04.934836+00:00"
+ },
+ {
+  "kind": "followup",
+  "model_key": "flux-3.1",
+  "model_name": "FLUX 3.1 Image",
+  "platforms": {
+   "runware": "https://runware.ai/models/bfl-flux-3-1-image"
+  },
+  "at": "2026-12-05T20:10:30.910646+00:00"
  }
 ]

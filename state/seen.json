@@ -1336,6 +1336,7 @@
    "Retro-Diffusion/rd-flow-64",
    "StudioYebisu-ship-it/Drama-3-Japanese-speech-cpp-gguf",
    "TenStrip/MMH3_Sulphur3Eros_Loras-MLP-energy-patches",
+   "TensorForger/Steppe-Flux.2",
    "TensorForger/Steppe-Wan2.1",
    "Viggle/Viggle-Image-Swap",
    "Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
@@ -1551,6 +1552,7 @@
    "https://elevenlabs.io/blog/what-is-webrtc",
    "https://elevenlabs.io/blog/whatsnewinaudiobooks",
    "https://elevenlabs.io/blog/yahoo",
+   "https://higgsfield.ai/creator-hub/changelog#2m-ai-film-workshop",
    "https://higgsfield.ai/creator-hub/changelog#ads-studio-video-ads",
    "https://higgsfield.ai/creator-hub/changelog#claude-linked-billing",
    "https://higgsfield.ai/creator-hub/changelog#discord-300k-contest",
@@ -1558,6 +1560,7 @@
    "https://higgsfield.ai/creator-hub/changelog#editing-room",
    "https://higgsfield.ai/creator-hub/changelog#fable-5-2",
    "https://higgsfield.ai/creator-hub/changelog#film-festival-winners",
+   "https://higgsfield.ai/creator-hub/changelog#flux-3-1-image",
    "https://higgsfield.ai/creator-hub/changelog#gemini-4-carbon",
    "https://higgsfield.ai/creator-hub/changelog#gemini-4-neon",
    "https://higgsfield.ai/creator-hub/changelog#gemini-omni-flash-1-2",
@@ -1565,6 +1568,7 @@
    "https://higgsfield.ai/creator-hub/changelog#gpt-6-2-astra-sol",
    "https://higgsfield.ai/creator-hub/changelog#gpt-image-2-6",
    "https://higgsfield.ai/creator-hub/changelog#higgsfield-gpu",
+   "https://higgsfield.ai/creator-hub/changelog#higgsfield-talent",
    "https://higgsfield.ai/creator-hub/changelog#ideogram-4-6",
    "https://higgsfield.ai/creator-hub/changelog#inkling-2-small",
    "https://higgsfield.ai/creator-hub/changelog#kling-4-0-flash",
@@ -1582,6 +1586,7 @@
    "https://higgsfield.ai/creator-hub/changelog#shorts",
    "https://higgsfield.ai/creator-hub/changelog#talent-contest",
    "https://higgsfield.ai/creator-hub/changelog#talent-contest-submissions-closed",
+   "https://higgsfield.ai/creator-hub/changelog#talent-contest-winners",
    "https://huggingface.co/blog/3d-lora-finetuning",
    "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
    "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
@@ -2834,6 +2839,7 @@
    "https://lumalabs.ai/news/ai-video-upscalers",
    "https://lumalabs.ai/news/ai-virtual-tools-e-commerce",
    "https://lumalabs.ai/news/anime-ai-prompts",
+   "https://lumalabs.ai/news/arcads-pricing",
    "https://lumalabs.ai/news/background-change-prompts",
    "https://lumalabs.ai/news/best-ai-packaging-design-tools-cpg-brands",
    "https://lumalabs.ai/news/best-ai-video-models",
@@ -4198,6 +4204,11 @@
    "model_key": "6aa129f0e0a095a9",
    "source": "retire",
    "at": "2026-12-05T17:10:42.416823+00:00"
+  },
+  {
+   "model_key": "flux-3.1",
+   "source": "runware",
+   "at": "2026-12-05T20:10:30.471722+00:00"
   }
  ],
  "seeded_labels": [
