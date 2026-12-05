@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "models": {
   "alibaba/happyhorse-1.0": {
    "price": {
@@ -4352,6 +4352,12 @@
     ],
     "model variant=video_in, target resolution=720p": [
      "$0.9676 per second of output video"
+    ],
+    "model variant=non_video_in, target resolution=4k": [
+     "$1.10 per second of output video"
+    ],
+    "model variant=video_in, target resolution=4k": [
+     "$4.60 per second of output video"
     ]
    },
    "options": {
@@ -4379,7 +4385,8 @@
      "type": "string",
      "enum": [
       "480p",
-      "720p"
+      "720p",
+      "4k"
      ],
      "default": "720p"
     },
